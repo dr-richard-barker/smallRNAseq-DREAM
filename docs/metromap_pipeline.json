@@ -1,0 +1,630 @@
+{
+  "nodes": [
+    {
+      "id": "n_sra",
+      "label": "SRA / OSDR",
+      "sub": "Raw FASTQ & Metadata",
+      "x": 90,
+      "y": 230,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l0",
+          "value": [
+            "e0"
+          ]
+        },
+        {
+          "key": "l1",
+          "value": [
+            "e5"
+          ]
+        },
+        {
+          "key": "l2",
+          "value": [
+            "e10"
+          ]
+        },
+        {
+          "key": "l3",
+          "value": [
+            "e15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_mirnaqc",
+      "label": "mirnaQC",
+      "sub": "Read & Adapter QC",
+      "x": 250,
+      "y": 130,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l0",
+          "value": [
+            "e0",
+            "e1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_srnabench",
+      "label": "sRNAbench",
+      "sub": "Align & Quantify",
+      "x": 430,
+      "y": 130,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l0",
+          "value": [
+            "e1",
+            "e2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_srnade",
+      "label": "sRNAde",
+      "sub": "Differential Expr.",
+      "x": 610,
+      "y": 130,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l0",
+          "value": [
+            "e2",
+            "e3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_mirnovo",
+      "label": "mirNOVO",
+      "sub": "De-novo Discovery",
+      "x": 790,
+      "y": 130,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l0",
+          "value": [
+            "e3",
+            "e4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_trimqc",
+      "label": "Trim & QC",
+      "sub": "Adapter Trimming",
+      "x": 250,
+      "y": 230,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l1",
+          "value": [
+            "e5",
+            "e6"
+          ]
+        },
+        {
+          "key": "l2",
+          "value": [
+            "e10",
+            "e11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_mirdp2",
+      "label": "miRDeep-P2",
+      "sub": "Plant Prediction",
+      "x": 430,
+      "y": 210,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l1",
+          "value": [
+            "e6",
+            "e7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_deseq2_p",
+      "label": "DESeq2",
+      "sub": "Plant DE",
+      "x": 610,
+      "y": 210,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l1",
+          "value": [
+            "e7",
+            "e8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_targets",
+      "label": "Target Prediction",
+      "sub": "BLAST / mRNA Pairs",
+      "x": 790,
+      "y": 210,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l1",
+          "value": [
+            "e8",
+            "e9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_mirdeep2",
+      "label": "miRDeep2",
+      "sub": "Animal Prediction",
+      "x": 430,
+      "y": 290,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l2",
+          "value": [
+            "e11",
+            "e12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_deseq2_a",
+      "label": "DESeq2 / edgeR",
+      "sub": "Animal DE",
+      "x": 610,
+      "y": 290,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l2",
+          "value": [
+            "e12",
+            "e13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_fastqc",
+      "label": "FastQC / Trim Galore",
+      "sub": "nf-core QC",
+      "x": 250,
+      "y": 370,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l3",
+          "value": [
+            "e15",
+            "e16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_bowtie",
+      "label": "Bowtie / miRTrace",
+      "sub": "nf-core Align",
+      "x": 430,
+      "y": 370,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l3",
+          "value": [
+            "e16",
+            "e17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_multiqc",
+      "label": "MultiQC",
+      "sub": "Baseline Report",
+      "x": 610,
+      "y": 370,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l3",
+          "value": [
+            "e17",
+            "e18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_osdr",
+      "label": "OSDR API",
+      "sub": "osdr_fetch.py",
+      "x": 90,
+      "y": 460,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l4",
+          "value": [
+            "e19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_cohort",
+      "label": "Animal sRNA Cohort",
+      "sub": "OSD-334..337, 483",
+      "x": 340,
+      "y": 460,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l4",
+          "value": [
+            "e19",
+            "e20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_plant_rnaseq",
+      "label": "Plant Bulk RNA-seq",
+      "sub": "OSD-437 et al. (Precursor)",
+      "x": 610,
+      "y": 460,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l4",
+          "value": [
+            "e20",
+            "e21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n_outputs",
+      "label": "Figures 1-7 & Zenodo",
+      "sub": "Manuscript & FAIR Archive",
+      "x": 930,
+      "y": 260,
+      "fixed": 1,
+      "type": 0,
+      "edges": [
+        {
+          "key": "l0",
+          "value": [
+            "e4"
+          ]
+        },
+        {
+          "key": "l1",
+          "value": [
+            "e9"
+          ]
+        },
+        {
+          "key": "l2",
+          "value": [
+            "e13"
+          ]
+        },
+        {
+          "key": "l3",
+          "value": [
+            "e18"
+          ]
+        },
+        {
+          "key": "l4",
+          "value": [
+            "e21"
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": "l0",
+      "name": "Recommended Cross-Species (sRNAtoolbox)",
+      "color": "#3B6EA5",
+      "nodes": [
+        "n_sra",
+        "n_mirnaqc",
+        "n_srnabench",
+        "n_srnade",
+        "n_mirnovo",
+        "n_outputs"
+      ]
+    },
+    {
+      "id": "l1",
+      "name": "Plant-Specific Arm (miRDeep-P2)",
+      "color": "#3FB6A8",
+      "nodes": [
+        "n_sra",
+        "n_trimqc",
+        "n_mirdp2",
+        "n_deseq2_p",
+        "n_targets",
+        "n_outputs"
+      ]
+    },
+    {
+      "id": "l2",
+      "name": "Animal-Specific Arm (miRDeep2)",
+      "color": "#D97706",
+      "nodes": [
+        "n_sra",
+        "n_trimqc",
+        "n_mirdeep2",
+        "n_deseq2_a",
+        "n_outputs"
+      ]
+    },
+    {
+      "id": "l3",
+      "name": "nf-core/smrnaseq Baseline",
+      "color": "#64748B",
+      "nodes": [
+        "n_sra",
+        "n_fastqc",
+        "n_bowtie",
+        "n_multiqc",
+        "n_outputs"
+      ]
+    },
+    {
+      "id": "l4",
+      "name": "OSDR & Plant RNA-seq Audit",
+      "color": "#7C3AED",
+      "nodes": [
+        "n_osdr",
+        "n_cohort",
+        "n_plant_rnaseq",
+        "n_outputs"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "e0",
+      "source": "n_sra",
+      "target": "n_mirnaqc",
+      "path": [
+        "l0"
+      ]
+    },
+    {
+      "id": "e1",
+      "source": "n_mirnaqc",
+      "target": "n_srnabench",
+      "path": [
+        "l0"
+      ]
+    },
+    {
+      "id": "e2",
+      "source": "n_srnabench",
+      "target": "n_srnade",
+      "path": [
+        "l0"
+      ]
+    },
+    {
+      "id": "e3",
+      "source": "n_srnade",
+      "target": "n_mirnovo",
+      "path": [
+        "l0"
+      ]
+    },
+    {
+      "id": "e4",
+      "source": "n_mirnovo",
+      "target": "n_outputs",
+      "path": [
+        "l0"
+      ]
+    },
+    {
+      "id": "e5",
+      "source": "n_sra",
+      "target": "n_trimqc",
+      "path": [
+        "l1"
+      ]
+    },
+    {
+      "id": "e6",
+      "source": "n_trimqc",
+      "target": "n_mirdp2",
+      "path": [
+        "l1"
+      ]
+    },
+    {
+      "id": "e7",
+      "source": "n_mirdp2",
+      "target": "n_deseq2_p",
+      "path": [
+        "l1"
+      ]
+    },
+    {
+      "id": "e8",
+      "source": "n_deseq2_p",
+      "target": "n_targets",
+      "path": [
+        "l1"
+      ]
+    },
+    {
+      "id": "e9",
+      "source": "n_targets",
+      "target": "n_outputs",
+      "path": [
+        "l1"
+      ]
+    },
+    {
+      "id": "e10",
+      "source": "n_sra",
+      "target": "n_trimqc",
+      "path": [
+        "l2"
+      ]
+    },
+    {
+      "id": "e11",
+      "source": "n_trimqc",
+      "target": "n_mirdeep2",
+      "path": [
+        "l2"
+      ]
+    },
+    {
+      "id": "e12",
+      "source": "n_mirdeep2",
+      "target": "n_deseq2_a",
+      "path": [
+        "l2"
+      ]
+    },
+    {
+      "id": "e13",
+      "source": "n_deseq2_a",
+      "target": "n_outputs",
+      "path": [
+        "l2"
+      ]
+    },
+    {
+      "id": "e14",
+      "source": "n_sra",
+      "target": "n_fastqc",
+      "path": [
+        "l3"
+      ]
+    },
+    {
+      "id": "e15",
+      "source": "n_fastqc",
+      "target": "n_bowtie",
+      "path": [
+        "l3"
+      ]
+    },
+    {
+      "id": "e16",
+      "source": "n_bowtie",
+      "target": "n_multiqc",
+      "path": [
+        "l3"
+      ]
+    },
+    {
+      "id": "e17",
+      "source": "n_multiqc",
+      "target": "n_outputs",
+      "path": [
+        "l3"
+      ]
+    },
+    {
+      "id": "e18",
+      "source": "n_osdr",
+      "target": "n_cohort",
+      "path": [
+        "l4"
+      ]
+    },
+    {
+      "id": "e19",
+      "source": "n_cohort",
+      "target": "n_plant_rnaseq",
+      "path": [
+        "l4"
+      ]
+    },
+    {
+      "id": "e20",
+      "source": "n_plant_rnaseq",
+      "target": "n_outputs",
+      "path": [
+        "l4"
+      ]
+    }
+  ],
+  "dummyid": 1,
+  "octoforce": [
+    1,
+    1
+  ],
+  "timeforce": [
+    0,
+    0
+  ],
+  "monoforce": [
+    0,
+    0
+  ],
+  "charge": -100,
+  "gravity": 0.01,
+  "friction": 0.9,
+  "linkStrength": 1,
+  "linkDistance": 150,
+  "size": [
+    1040,
+    540
+  ],
+  "mode": 1
+}
