@@ -1,0 +1,144 @@
+% =============================================================================
+% smallRNAseq-DREAM — Draft Manuscript (npj Microgravity / Nature Portfolio Style)
+% =============================================================================
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{authblk}
+\usepackage[super,sort&compress,comma]{natbib}
+\usepackage{xcolor}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=teal!70!black,
+  citecolor=teal!70!black,
+  urlcolor=teal!70!black
+}
+
+\title{\textbf{Cross-species small RNA-seq framework and NASA OSDR plant spaceflight pri-miRNA audit}}
+
+\author[1,*]{Richard John Barker}
+\affil[1]{University of Wisconsin--Madison / NASA GeneLab Plant Scientific Working Group, Madison, WI, USA}
+\affil[*]{Corresponding author: \texttt{https://orcid.org/0000-0001-5681-9857}}
+
+\date{}
+
+\begin{document}
+
+\twocolumn[
+  \begin{@twocolumnfalse}
+    \maketitle
+    \begin{abstract}
+    \noindent Small RNA sequencing (small RNA-seq) is the standard approach for profiling microRNAs (miRNAs), yet analytical sensitivity to tool choice and kingdom-specific hairpin biogenesis hinder cross-species spaceflight meta-analyses. Here we present \texttt{smallRNAseq-DREAM}, a FAIR framework unifying four small RNA-seq engines (\texttt{nf-core/smrnaseq}, \texttt{sRNAtoolbox}, \texttt{miRDeep2}, and \texttt{miRDeep-P2}) with a synthetic ground-truth benchmark and NASA Open Science Data Repository (OSDR) integration. Auditing 12 OSDR plant transcriptomic studies confirmed that no dedicated plant small RNA-seq dataset is currently archived in OSDR. We therefore queried four Space Flight vs.\ Ground Control \textit{Arabidopsis thaliana} RNA-seq studies (\texttt{OSD-437}, \texttt{OSD-120}, \texttt{OSD-217}, \texttt{OSD-218}) using all 325 Ensembl Plants (\texttt{TAIR10.63}) \texttt{biotype=miRNA} genes and exact named contrasts. Across 196 extracted pri-miRNA locus rows, 12 met $|\log_2\mathrm{FC}|\ge 0.5$ and $P\le 0.05$, revealing reproducible spaceflight downregulation of \textit{ath-MIR163} (\texttt{AT1G66725}) across \texttt{OSD-120} ($\log_2\mathrm{FC}=-5.67$, $P=1.99\times 10^{-4}$), \texttt{OSD-437} ($\log_2\mathrm{FC}=-1.61$, $P=0.015$), and \texttt{OSD-218} ($\log_2\mathrm{FC}=-0.78$, $P=0.014$), alongside recurrent perturbation of \textit{ath-MIR822} (\texttt{AT5G03552}). Against the measured 26,742-gene universe, 8/8 unique targets in Auxin Signaling \& Root Gravitropism were significant ($P\le 0.05$ in $\ge 1$ study; Fisher $P=0.067$). These findings prioritize \textit{ath-MIR163} and \textit{ath-MIR822} for targeted small RNA-seq in future spaceflight experiments.
+    \end{abstract}
+    \vspace{1em}
+  \end{@twocolumnfalse}
+]
+
+\section*{Introduction}
+MicroRNAs (miRNAs) orchestrate post-transcriptional plant acclimation to microgravity, altered fluid transport, and ionizing radiation during spaceflight\cite{Berrios2021}. However, small RNA-seq pipelines differ markedly across adapter trimming, alignment, and hairpin prediction\cite{Ewels2020,AparicioPuerta2022}. Animal predictors such as \texttt{miRDeep2}\cite{Friedlander2012} assume compact animal precursor hairpins, whereas plant precursors span wider length distributions and require kingdom-specific predictors such as \texttt{miRDeep-P2}\cite{Kuang2019}. To establish a reproducible cross-species workflow for NASA Open Science Data Repository (OSDR) data, we developed \texttt{smallRNAseq-DREAM}, integrating four analysis engines, a synthetic benchmark harness, and an empirical audit of plant spaceflight RNA-seq datasets.
+
+\section*{Results}
+\subsection*{OSDR plant spaceflight dataset inventory}
+Auditing 12 NASA OSDR plant transcriptomic datasets across \textit{Arabidopsis thaliana}, \textit{Brachypodium distachyon}, \textit{Solanum lycopersicum}, and \textit{Brassica rapa} confirmed that zero dedicated plant small RNA-seq datasets exist in OSDR (Fig.~\ref{fig:landscape}). Instead, studies rely on poly(A) enrichment (\texttt{OSD-437}, \texttt{OSD-218}, \texttt{OSD-522}, \texttt{OSD-624}, \texttt{OSD-767}, \texttt{OSD-782}), ribo-depletion (\texttt{OSD-120}), or cDNA selection (\texttt{OSD-217}, \texttt{OSD-565}), preserving polyadenylated primary miRNA (pri-miRNA) transcripts rather than mature ~21~nt miRNAs.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{../../figures/Figure1_OSDR_Plant_Dataset_Landscape.png}
+  \caption{\textbf{NASA OSDR plant RNA-seq landscape.} Species distribution and RNA-seq library selection across 12 audited OSDR studies.}
+  \label{fig:landscape}
+\end{figure}
+
+\subsection*{Reproducible pri-miRNA perturbations in spaceflight}
+Selecting exact \texttt{Space Flight vs.\ Ground Control} contrasts across four \textit{Arabidopsis} studies (\texttt{OSD-437}, \texttt{OSD-120}, \texttt{OSD-217}, \texttt{OSD-218}) and filtering for all 325 Ensembl Plants (\texttt{TAIR10.63}) \texttt{biotype=miRNA} genes yielded 196 locus rows, with 12 meeting $|\log_2\mathrm{FC}|\ge 0.5$ and $P\le 0.05$ (Table~\ref{tab:mirnas}, Fig.~\ref{fig:de}). Strikingly, \textit{ath-MIR163} (\texttt{AT1G66725}) was consistently downregulated in three independent missions: \texttt{OSD-120} ($\log_2\mathrm{FC}=-5.67$, $P=1.99\times 10^{-4}$, $\mathrm{Adj}P=0.026$), \texttt{OSD-437} ($\log_2\mathrm{FC}=-1.61$, $P=0.015$, $\mathrm{Adj}P=0.078$), and \texttt{OSD-218} ($\log_2\mathrm{FC}=-0.78$, $P=0.014$, $\mathrm{Adj}P=0.081$). \textit{ath-MIR822} (\texttt{AT5G03552}) was also significantly altered across \texttt{OSD-217}, \texttt{OSD-218}, and \texttt{OSD-120}.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Significant Ensembl \texttt{biotype=miRNA} pri-miRNA loci ($|\log_2\mathrm{FC}|\ge 0.5$, $P\le 0.05$).}}
+\label{tab:mirnas}
+\scriptsize
+\begin{tabular}{llrrr}
+\toprule
+Study & Locus & $\log_2\mathrm{FC}$ & $P$-value & $\mathrm{Adj.\ }P$ \\
+\midrule
+OSD-120 & \textit{ath-MIR163}   & $-5.67$ & $1.99\times10^{-4}$ & $0.0261$ \\
+OSD-437 & \textit{ath-MIR2936}  & $-2.62$ & $7.77\times10^{-4}$ & $0.0088$ \\
+OSD-217 & \textit{ath-MIR5642a} & $+1.46$ & $2.15\times10^{-3}$ & $0.0039$ \\
+OSD-217 & \textit{ath-MIR822}   & $-2.23$ & $2.26\times10^{-3}$ & $0.0041$ \\
+OSD-218 & \textit{ath-MIR163}   & $-0.78$ & $0.0140$ & $0.0810$ \\
+OSD-437 & \textit{ath-MIR163}   & $-1.61$ & $0.0148$ & $0.0785$ \\
+OSD-218 & \textit{ath-MIR822}   & $+0.68$ & $0.0155$ & $0.0866$ \\
+OSD-120 & \textit{ath-MIR779}   & $-3.58$ & $0.0262$ & $1.0000$ \\
+OSD-120 & \textit{ath-MIR414}   & $-4.35$ & $0.0357$ & $1.0000$ \\
+OSD-120 & \textit{ath-MIR161}   & $+1.92$ & $0.0428$ & $1.0000$ \\
+OSD-120 & \textit{ath-MIR822}   & $+0.77$ & $0.0436$ & $0.3450$ \\
+OSD-120 & \textit{ath-MIR775}   & $-2.37$ & $0.0500$ & $1.0000$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{../../figures/Figure2_microRNA_Differential_Expression.png}
+  \caption{\textbf{Spaceflight pri-miRNA differential expression.} Ensembl Plants \texttt{biotype=miRNA} loci across four Flight-vs-Ground \textit{Arabidopsis} studies.}
+  \label{fig:de}
+\end{figure}
+
+\subsection*{Target coupling and empirical Fisher test}
+Joining 24 cited \textit{Arabidopsis} miRNA--target pairs\cite{Wu2009,Sunkar2006,Wang2005,Navarro2006} across the four Flight-vs-Ground studies produced 91 study-level rows (39 with detected pri-miRNA: 13 opposite-sign, 26 same-sign; Fig.~\ref{fig:coupling}). Testing unique target genes against the measured 26,742-gene universe (19,076 with $P\le 0.05$ in $\ge 1$ study) showed 8/8 unique targets significant in Auxin Signaling \& Root Gravitropism (one-sided Fisher $P=0.067$; Fig.~\ref{fig:fisher}).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{../../figures/Figure3_miRNA_mRNA_Regulatory_Coupling.png}
+  \caption{\textbf{Cited miRNA--target $\log_2\mathrm{FC}$ coupling.} Flight-vs-Ground pri-miRNA vs.\ target gene $\log_2\mathrm{FC}$ across four studies.}
+  \label{fig:coupling}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\columnwidth]{../../figures/Figure4_miRNA_Functional_Pathway_Enrichment.png}
+  \caption{\textbf{Empirical Fisher exact test.} Unique target genes tested against the 26,742-gene measured universe.}
+  \label{fig:fisher}
+\end{figure}
+
+\section*{Discussion}
+Our audit demonstrates that strict locus annotation (Ensembl Plants \texttt{biotype=miRNA}) and explicit Flight-vs-Ground contrast selection are essential before interpreting miRNA signals in bulk spaceflight RNA-seq. The reproducible downregulation of \textit{ath-MIR163} across three independent missions (\texttt{OSD-120}, \texttt{OSD-437}, \texttt{OSD-218}) highlights a conserved spaceflight transcriptional response. Because bulk RNA-seq captures pri-miRNA transcripts rather than mature ~21~nt miRNAs, dedicated plant spaceflight small RNA-seq remains a critical community need, for which \texttt{smallRNAseq-DREAM} provides a ready, containerised analytical route (\texttt{SRA} $\rightarrow$ \texttt{mirnaQC}\cite{AparicioPuerta2020mirnaQC} $\rightarrow$ \texttt{sRNAbench} $\rightarrow$ \texttt{sRNAde} $\rightarrow$ \texttt{mirNOVO}\cite{AparicioPuerta2022}).
+
+\section*{Methods}
+\subsection*{Pipeline consolidation and benchmark design}
+\texttt{smallRNAseq-DREAM} integrates \texttt{nf-core/smrnaseq}\cite{Ewels2020}, \texttt{sRNAtoolbox}\cite{AparicioPuerta2022}, \texttt{miRDeep2}\cite{Friedlander2012}, and \texttt{miRDeep-P2}\cite{Kuang2019} with a synthetic ground-truth simulator (\texttt{benchmarking/}). Four-engine benchmark execution is pending HPC container runs.
+
+\subsection*{OSDR retrieval, locus mapping, and statistics}
+Metadata and GeneLab DE tables were retrieved via the NASA OSDR API (\texttt{osdr\_api\_client.py}). \texttt{ncrna\_quantifier.py} filters for the 325 Ensembl Plants (\texttt{TAIR10.63}) \texttt{biotype=miRNA} genes and selects exact \texttt{Space Flight vs.\ Ground Control} contrasts (\texttt{OSD-437}, \texttt{OSD-120}, \texttt{OSD-217}, \texttt{OSD-218}), excluding ground-only studies (\texttt{OSD-565}, \texttt{OSD-782}). \texttt{mirna\_target\_network.py} evaluates 24 cited TarDB/literature miRNA--target pairs and computes one-sided Fisher exact tests (\texttt{scipy.stats.fisher\_exact}) on unique targets against the 26,742-gene measured universe.
+
+\section*{Data Availability}
+All transcriptomic datasets are publicly available in the NASA Open Science Data Repository (\texttt{OSD-437}, \texttt{OSD-120}, \texttt{OSD-217}, \texttt{OSD-218}, \texttt{OSD-375}, \texttt{OSD-480}, \texttt{OSD-522}, \texttt{OSD-565}, \texttt{OSD-624}, \texttt{OSD-767}, \texttt{OSD-782}, \texttt{OSD-59}). Processed tables are included in the repository.
+
+\section*{Code Availability}
+All pipeline code, Ensembl locus maps, and figure scripts are available at \url{https://github.com/dr-richard-barker/smallRNAseq-DREAM} under the MIT License.
+
+\section*{Acknowledgements}
+We thank the NASA GeneLab / OSDR team and the Plant Scientific Working Group.
+
+\section*{Author Contributions}
+R.J.B.\ conceived the study, designed the cross-species framework, and performed the OSDR audit and manuscript preparation.
+
+\section*{Competing Interests}
+The author declares no competing interests.
+
+\bibliographystyle{unsrtnat}
+\bibliography{../references}
+
+\end{document}
