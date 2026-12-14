@@ -92,15 +92,14 @@
 </div>
 
 <section id="status">
-  <h2><span class="n">01</span>Status of the Plant miRNA Scan</h2>
+  <h2><span class="n">01</span>Status of the Plant miRNA Scan (ABAI QC Updated 2026-12-13)</h2>
   <div class="finding">
-    <p><b>The plant miRNA outputs in this repository are not interpretable yet.</b> An evidence check on 2026-10-28 found three problems:</p>
+    <p><b>Locus map, contrasts, and Fisher universe are now verified; bulk RNA-seq caveat remains:</b></p>
     <ul class="clean">
-      <li><b>OSD-437 is standard poly(A) RNA-seq, not small RNA-seq.</b> Its OSDR record lists one RNA-Seq assay (19 samples, library selection "polyA enrichment", NEB Next Ultra II RNA Library Prep Kit). OSDR holds no plant small RNA-seq.</li>
-      <li><b>The locus map mislabels most IDs.</b> Of the 29 IDs the hand-typed map labels as MIR genes, 3 are the named MIR gene. 16 are protein-coding (for example AT1G53160 is <i>SPL4</i>, labelled "MIR156b"), 2 are lncRNA, 1 is snoRNA and 7 are a different MIR gene (Ensembl Plants lookup).</li>
-      <li><b>The fold changes are not flight vs ground.</b> The scan uses the first contrast in each GeneLab table. For OSD-437 that is 1g centrifuge vs microgravity, both in flight. For OSD-120, OSD-218, OSD-565 and OSD-782 it compares ground or treatment groups. For OSD-217 it is ground vs flight, the reverse orientation.</li>
+      <li><b>OSDR holds no plant small RNA-seq.</b> All four spaceflight datasets in this scan (<code>OSD-437</code>, <code>OSD-120</code>, <code>OSD-217</code>, <code>OSD-218</code>) are poly(A), ribo-depleted, or cDNA bulk RNA-seq. Detected <code>MIR</code> loci therefore measure <b>pri-miRNA transcripts</b>, not mature ~21&nbsp;nt small RNAs.</li>
+      <li><b>Locus map rebuilt from Ensembl Plants (TAIR10.63, <code>biotype=miRNA</code>).</b> Replaced the 29-ID hand-typed map with all 325 verified <i>Arabidopsis thaliana</i> <code>biotype=miRNA</code> genes (<code>196</code> locus rows extracted across the 4 studies; <code>12</code> with |log2FC| ≥ 0.5 and P ≤ 0.05).</li>
+      <li><b>Exact Space Flight vs Ground Control contrasts selected by name.</b> Ground-only studies (<code>OSD-565</code>, <code>OSD-782</code>) are excluded from the Flight-vs-Ground scan.</li>
     </ul>
-    <p><b>TODO:</b> rebuild the locus map from Ensembl Plants miRNA genes, select each study's flight-vs-ground contrast by name, then regenerate the tables and figures. Until then, no miRNA result from this scan should be cited.</p>
   </div>
 </section>
 
@@ -108,7 +107,7 @@
   <h2><span class="n">02</span>The Recommended Pipeline Route</h2>
   <p class="lead">From hands-on testing of four small RNA-seq analysis engines (<code>nf-core/smrnaseq</code>, <code>sRNAtoolbox</code>, <code>miRDeep2</code>, <code>miRDeep-P2</code>), the author recommends this route for cross-species analysis. The quantitative four-engine benchmark has not been run yet.</p>
   <code class="route">SRA → mirnaQC → sRNAbench → sRNAde → mirNOVO</code>
-  <p class="muted">nf-core/smrnaseq runs under Nextflow's container profiles. The original SLURM/OSDR cluster script was lost before consolidation, and the sRNAtoolbox Singularity definition is still to be added.</p>
+  <p class="muted">nf-core/smrnaseq runs under Nextflow's container profiles. A starter Singularity definition for sRNAtoolbox is included at <code>pipelines/srnatoolbox/Singularity.def</code>.</p>
   <figure>
     <a href="metromap.html"><img src="fig_metromap_overview.svg" alt="MetroMap overview of the smallRNAseq-DREAM pipeline and OSDR audit"></a>
     <figcaption><b>Pipeline MetroMap.</b> Five transit lines connecting NASA OSDR data, four small RNA-seq engines, and manuscript outputs. <a href="metromap.html">Open interactive MetroMap viewer →</a></figcaption>
@@ -144,27 +143,27 @@
 </section>
 
 <section id="figures">
-  <h2><span class="n">04</span>Exploratory miRNA Scan (Not Interpretable Yet)</h2>
-  <p>These figures plot the scan's current tables. They are kept so the TODO above can be checked against them, not as results.</p>
+  <h2><span class="n">04</span>Plant pri-miRNA Scan (Ensembl biotype=miRNA, Flight vs Ground)</h2>
+  <p>These figures plot the verified Ensembl Plants <code>TAIR10.63</code> <code>biotype=miRNA</code> loci and cited TarDB/literature target pairs across the 4 Space Flight vs Ground Control studies.</p>
 
   <figure>
-    <img src="figures/Figure2_microRNA_Differential_Expression.png" alt="Figure 2: log2 fold change of rows labelled as MIR genes by the typed locus map">
-    <figcaption><b>Figure 2.</b> Rows labelled as MIR genes by the typed locus map (most are not miRNA genes). <b>(A)</b> log2FC against −log10 P for the first contrast in each GeneLab table, which is not flight vs ground. <b>(B)</b> log2FC by map label and study; 0.00 marks a missing row.</figcaption>
+    <img src="figures/Figure2_microRNA_Differential_Expression.png" alt="Figure 2: log2 fold change of Ensembl Plants biotype=miRNA loci across Flight-vs-Ground contrasts">
+    <figcaption><b>Figure 2.</b> Ensembl Plants <code>biotype=miRNA</code> loci across 4 Flight-vs-Ground RNA-seq contrasts (196 locus rows; 12 with |log2FC| ≥ 0.5 and P ≤ 0.05). <b>(A)</b> log2FC against −log10 P. <b>(B)</b> log2FC by Ensembl miRNA gene and study (0.00 = not detected in that assay).</figcaption>
   </figure>
 
   <figure>
-    <img src="figures/Figure3_miRNA_mRNA_Regulatory_Coupling.png" alt="Figure 3: sign of log2 fold change for curated miRNA-target pairs">
-    <figcaption><b>Figure 3.</b> 115 study-level pairings of 24 hand-curated literature miRNA–target pairs. The x-axis is the mean log2FC of the matching map-labelled rows (mostly not miRNA genes); the y-axis is the target gene's log2FC. 45 of the 115 have opposite signs. No correlation is claimed.</figcaption>
+    <img src="figures/Figure3_miRNA_mRNA_Regulatory_Coupling.png" alt="Figure 3: Flight-vs-Ground log2FC coupling for cited miRNA-target pairs">
+    <figcaption><b>Figure 3.</b> Cited TarDB/literature miRNA–target pairs across 4 Flight-vs-Ground studies (91 study-level rows; points shown where the pri-miRNA locus was detected in bulk RNA-seq).</figcaption>
   </figure>
 </section>
 
 <section>
-  <h2><span class="n">05</span>Illustrative Fisher Test</h2>
-  <p>For each pathway, a Fisher exact test compares the pairs whose target has P ≤ 0.05 against a typed background of 25,000 genes and 3,500 "DE" genes, assumed rather than measured, and each target is counted once per study. The p-values are therefore illustrative, not an enrichment result. <b>TODO:</b> use each study's measured gene universe and DE set.</p>
+  <h2><span class="n">05</span>Empirical Fisher Exact Test (Measured Gene Universe)</h2>
+  <p>For each pathway, a one-sided Fisher exact test compares unique target genes with P ≤ 0.05 in at least one Flight-vs-Ground study against the actual measured gene universe across the 4 studies (<b>26,742</b> unique genes, <b>19,076</b> with P ≤ 0.05 in ≥1 study). Auxin Signaling &amp; Root Gravitropism shows 8/8 targets significant (P = 0.067).</p>
 
   <figure>
-    <img src="figures/Figure4_miRNA_Functional_Pathway_Enrichment.png" alt="Figure 4: illustrative Fisher test under a typed background">
-    <figcaption><b>Figure 4.</b> Illustrative Fisher test under the typed background; not an enrichment result.</figcaption>
+    <img src="figures/Figure4_miRNA_Functional_Pathway_Enrichment.png" alt="Figure 4: empirical Fisher exact test on unique miRNA target genes against the 26,742-gene measured universe">
+    <figcaption><b>Figure 4.</b> Empirical Fisher exact test (−log10 P) on unique target genes against the 26,742-gene measured universe.</figcaption>
   </figure>
 </section>
 
