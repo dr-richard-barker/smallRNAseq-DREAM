@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" width="1040" height="540" role="img" aria-label="smallRNAseq-DREAM MetroMap Pipeline Overview">
+<defs><style>
+  .bg { fill: #ffffff; }
+  .title { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+  .subtitle { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #475569; }
+  .line-path { fill: none; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; opacity: 0.9; }
+  .station-ring { fill: #ffffff; stroke-width: 3.5; }
+  .station-label { font: 600 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #0f172a; }
+  .station-sub { font: 400 9.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #64748b; }
+  .legend-text { font: 600 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #334155; }
+</style></defs>
+<rect class="bg" width="1040" height="540" rx="12"/>
+<text x="28" y="34" class="title">smallRNAseq-DREAM — Pipeline &amp; OSDR Audit MetroMap</text>
+<text x="28" y="54" class="subtitle">Five transit lines connecting NASA OSDR data, four small RNA-seq engines, and manuscript outputs</text>
+<path class="line-path" d="M 90 230 L 250 130 L 430 130 L 610 130 L 790 130 L 930 260" stroke="#3B6EA5"/>
+<path class="line-path" d="M 90 230 L 250 230 L 430 210 L 610 210 L 790 210 L 930 260" stroke="#3FB6A8"/>
+<path class="line-path" d="M 90 230 L 250 230 L 430 290 L 610 290 L 930 260" stroke="#D97706"/>
+<path class="line-path" d="M 90 230 L 250 370 L 430 370 L 610 370 L 930 260" stroke="#64748B"/>
+<path class="line-path" d="M 90 460 L 340 460 L 610 460 L 930 260" stroke="#7C3AED"/>
+<circle class="station-ring" cx="90" cy="230" r="8" stroke="#3B6EA5"/>
+<text x="90" y="214" text-anchor="middle" class="station-label">SRA / OSDR</text>
+<text x="90" y="201" text-anchor="middle" class="station-sub">Raw FASTQ & Metadata</text>
+<circle class="station-ring" cx="250" cy="130" r="6.5" stroke="#3B6EA5"/>
+<text x="250" y="116" text-anchor="middle" class="station-label">mirnaQC</text>
+<text x="250" y="103" text-anchor="middle" class="station-sub">Read & Adapter QC</text>
+<circle class="station-ring" cx="430" cy="130" r="6.5" stroke="#3B6EA5"/>
+<text x="430" y="116" text-anchor="middle" class="station-label">sRNAbench</text>
+<text x="430" y="103" text-anchor="middle" class="station-sub">Align & Quantify</text>
+<circle class="station-ring" cx="610" cy="130" r="6.5" stroke="#3B6EA5"/>
+<text x="610" y="116" text-anchor="middle" class="station-label">sRNAde</text>
+<text x="610" y="103" text-anchor="middle" class="station-sub">Differential Expr.</text>
+<circle class="station-ring" cx="790" cy="130" r="6.5" stroke="#3B6EA5"/>
+<text x="790" y="116" text-anchor="middle" class="station-label">mirNOVO</text>
+<text x="790" y="103" text-anchor="middle" class="station-sub">De-novo Discovery</text>
+<circle class="station-ring" cx="250" cy="230" r="8" stroke="#3FB6A8"/>
+<text x="250" y="216" text-anchor="middle" class="station-label">Trim & QC</text>
+<text x="250" y="203" text-anchor="middle" class="station-sub">Adapter Trimming</text>
+<circle class="station-ring" cx="430" cy="210" r="6.5" stroke="#3FB6A8"/>
+<text x="430" y="196" text-anchor="middle" class="station-label">miRDeep-P2</text>
+<text x="430" y="183" text-anchor="middle" class="station-sub">Plant Prediction</text>
+<circle class="station-ring" cx="610" cy="210" r="6.5" stroke="#3FB6A8"/>
+<text x="610" y="196" text-anchor="middle" class="station-label">DESeq2</text>
+<text x="610" y="183" text-anchor="middle" class="station-sub">Plant DE</text>
+<circle class="station-ring" cx="790" cy="210" r="6.5" stroke="#3FB6A8"/>
+<text x="790" y="196" text-anchor="middle" class="station-label">Target Prediction</text>
+<text x="790" y="183" text-anchor="middle" class="station-sub">BLAST / mRNA Pairs</text>
+<circle class="station-ring" cx="430" cy="290" r="6.5" stroke="#D97706"/>
+<text x="430" y="276" text-anchor="middle" class="station-label">miRDeep2</text>
+<text x="430" y="263" text-anchor="middle" class="station-sub">Animal Prediction</text>
+<circle class="station-ring" cx="610" cy="290" r="6.5" stroke="#D97706"/>
+<text x="610" y="276" text-anchor="middle" class="station-label">DESeq2 / edgeR</text>
+<text x="610" y="263" text-anchor="middle" class="station-sub">Animal DE</text>
+<circle class="station-ring" cx="250" cy="370" r="6.5" stroke="#64748B"/>
+<text x="250" y="390" text-anchor="middle" class="station-label">FastQC / Trim Galore</text>
+<text x="250" y="403" text-anchor="middle" class="station-sub">nf-core QC</text>
+<circle class="station-ring" cx="430" cy="370" r="6.5" stroke="#64748B"/>
+<text x="430" y="390" text-anchor="middle" class="station-label">Bowtie / miRTrace</text>
+<text x="430" y="403" text-anchor="middle" class="station-sub">nf-core Align</text>
+<circle class="station-ring" cx="610" cy="370" r="6.5" stroke="#64748B"/>
+<text x="610" y="390" text-anchor="middle" class="station-label">MultiQC</text>
+<text x="610" y="403" text-anchor="middle" class="station-sub">Baseline Report</text>
+<circle class="station-ring" cx="90" cy="460" r="6.5" stroke="#7C3AED"/>
+<text x="90" y="480" text-anchor="middle" class="station-label">OSDR API</text>
+<text x="90" y="493" text-anchor="middle" class="station-sub">osdr_fetch.py</text>
+<circle class="station-ring" cx="340" cy="460" r="6.5" stroke="#7C3AED"/>
+<text x="340" y="480" text-anchor="middle" class="station-label">Animal sRNA Cohort</text>
+<text x="340" y="493" text-anchor="middle" class="station-sub">OSD-334..337, 483</text>
+<circle class="station-ring" cx="610" cy="460" r="6.5" stroke="#7C3AED"/>
+<text x="610" y="480" text-anchor="middle" class="station-label">Plant Bulk RNA-seq</text>
+<text x="610" y="493" text-anchor="middle" class="station-sub">OSD-437 et al. (Precursor)</text>
+<circle class="station-ring" cx="930" cy="260" r="8" stroke="#3B6EA5"/>
+<text x="930" y="244" text-anchor="middle" class="station-label">Figures 1-7 & Zenodo</text>
+<text x="930" y="231" text-anchor="middle" class="station-sub">Manuscript & FAIR Archive</text>
+<line x1="28" y1="514" x2="46" y2="514" stroke="#3B6EA5" stroke-width="5" stroke-linecap="round"/>
+<text x="52" y="518" class="legend-text">Recommended Cross-Species (sRNAtoolbox)</text>
+<line x1="315.7" y1="514" x2="333.7" y2="514" stroke="#3FB6A8" stroke-width="5" stroke-linecap="round"/>
+<text x="339.7" y="518" class="legend-text">Plant-Specific Arm (miRDeep-P2)</text>
+<line x1="553.0" y1="514" x2="571.0" y2="514" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+<text x="577.0" y="518" class="legend-text">Animal-Specific Arm (miRDeep2)</text>
+<line x1="784.0" y1="514" x2="802.0" y2="514" stroke="#64748B" stroke-width="5" stroke-linecap="round"/>
+<text x="808.0" y="518" class="legend-text">nf-core/smrnaseq Baseline</text>
+<line x1="983.5" y1="514" x2="1001.5" y2="514" stroke="#7C3AED" stroke-width="5" stroke-linecap="round"/>
+<text x="1007.5" y="518" class="legend-text">OSDR & Plant RNA-seq Audit</text>
+</svg>
