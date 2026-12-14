@@ -71,8 +71,12 @@ in both animal and plant modes [NEEDS BENCHMARK: headline recall/precision/corre
 this basis we recommend the cross-species route SRA → mirnaQC → sRNAbench → sRNAde → mirNOVO.
 Applying the framework to OSDR, we find it currently contains no plant small RNA-seq; we
 therefore demonstrate a cross-study meta-analysis of the available animal spaceflight and
-radiation miRNA datasets, and recover precursor-level miRNA signal from standard *Arabidopsis*
-RNA-seq, keeping mature and precursor measurements as distinct layers.
+radiation miRNA datasets, and recover confirmed precursor-level (pri-miRNA) signal across four
+Flight-vs-Ground *Arabidopsis thaliana* RNA-seq studies (`OSD-437`, `OSD-120`, `OSD-217`,
+`OSD-218`) using 325 Ensembl Plants `TAIR10.63` `biotype=miRNA` genes (196 locus rows; 12
+differentially expressed at `|log2FC| >= 0.5` and `P <= 0.05`, including `ath-MIR163`
+consistently downregulated in `OSD-120`, `OSD-437`, and `OSD-218`), keeping mature and
+precursor measurements as distinct layers.
 
 **Conclusions.** smallRNAseq-DREAM is a FAIR, containerised small RNA-seq framework that
 provides an evidence-based cross-species pipeline recommendation, a reusable synthetic
@@ -278,6 +282,18 @@ abundance and are analysed as a distinct measurement layer; a more rigorous alte
 reads to the genome and counts over miRBase MIR loci with a feature-counting step, which is
 preferable for multi-exon or overlapping loci.
 
+To audit deposited GeneLab differential-expression tables directly (`ncrna_quantifier.py`,
+`mirna_target_network.py`), we additionally indexed all 325 *Arabidopsis thaliana* genes with
+`biotype=miRNA` from Ensembl Plants `TAIR10.63` (`data/ensembl_arabidopsis_mirnas.json`) and
+extracted each study's exact `Space Flight vs Ground Control` contrast by column name across four
+spaceflight studies (`OSD-437` 6 d uG vs 1G Earth, poly(A); `OSD-120` Col-0 Light FLT vs GC,
+ribo-depleted; `OSD-217` leaf FLT vs GC, cDNA; `OSD-218` 4 d Col-0 FLT vs GC, poly(A);
+excluding ground-only studies `OSD-565` and `OSD-782`). Twenty-four experimentally validated
+*Arabidopsis* miRNA–target pairs (cited from TarDB and primary literature) were joined to the
+same contrasts, and pathway enrichment was tested via a one-sided Fisher exact test on unique
+target genes (`P <= 0.05` in ≥1 study) against the measured 26,742-gene universe (`19,076` with
+`P <= 0.05` in ≥1 study).
+
 ## 3. Results
 
 3.1 **Deconstructing nf-core/smrnaseq** — the step map (Plan A → tidied Plan B); Fig 1.
@@ -298,6 +314,26 @@ preferable for multi-exon or overlapping loci.
     OSD-483) into one matrix with cross-species family pooling (**Fig 4, Fig 5, Table 4**), and
     (ii) recovers plant miRNA *precursor* signal from standard Arabidopsis RNA-seq (OSD-208/437),
     kept as a separate measurement layer. **[FIGURES: tool tested; panels from the full run]**
+3.8 **Confirmed plant pri-miRNA detection across Flight-vs-Ground OSDR RNA-seq** — across the
+    four *Arabidopsis thaliana* Space Flight vs Ground Control studies (`OSD-437`, `OSD-120`,
+    `OSD-217`, `OSD-218`), `ncrna_quantifier.py` extracted **196** verified Ensembl Plants
+    `TAIR10.63` `biotype=miRNA` locus rows, of which **12** met `|log2FC| >= 0.5` and `P <= 0.05`.
+    Notably, **`ath-MIR163` (`AT1G66725`)** was reproducibly **downregulated** across three
+    independent spaceflight experiments: `OSD-120` (`log2FC = -5.67`, `P = 1.99e-4`, `AdjP = 0.026`),
+    `OSD-437` (`log2FC = -1.61`, `P = 0.015`, `AdjP = 0.078`), and `OSD-218` (`log2FC = -0.78`,
+    `P = 0.014`, `AdjP = 0.081`). **`ath-MIR822` (`AT5G03552`)** was significantly altered in
+    three studies (`OSD-217` leaf `log2FC = -2.23`, `P = 2.26e-3`, `AdjP = 4.13e-3`; `OSD-218`
+    `log2FC = +0.68`, `P = 0.016`; `OSD-120` `log2FC = +0.77`, `P = 0.044`). Additional
+    significant loci included **`ath-MIR2936` (`AT4G04125`)** in `OSD-437` (`log2FC = -2.62`,
+    `P = 7.77e-4`, `AdjP = 8.80e-3`) and **`ath-MIR5642a` (`AT3G06345`)** in `OSD-217` leaf
+    (`log2FC = +1.46`, `P = 2.15e-3`, `AdjP = 3.94e-3`), alongside `ath-MIR779`, `ath-MIR414`,
+    `ath-MIR161`, and `ath-MIR775` in `OSD-120`. Joining the 24 cited TarDB/literature
+    miRNA–target pairs yielded **91** study-level rows (`39` with detected pri-miRNA: `13`
+    opposite-sign, `26` same-sign; `52` with pri-miRNA undetected in bulk RNA-seq). Across the
+    measured 26,742-gene universe (`19,076` genes with `P <= 0.05` in ≥1 study), *Auxin Signaling
+    & Root Gravitropism* had `8/8` unique targets significant (one-sided Fisher `P = 0.067`),
+    *ROS & Oxidative Stress Defense* had `3/3` (`P = 0.363`), and *Phase Change & Vegetative
+    Development* had `5/7` (`P = 0.677`) (Fig S2 / `figures/Figure2`–`Figure4`).
 
 ## 4. Discussion
 
@@ -381,11 +417,13 @@ pipeline, benchmarks four engines against synthetic data with absolute ground tr
 that evidence [NEEDS BENCHMARK] — recommends the route SRA → mirnaQC → sRNAbench → sRNAde →
 mirNOVO for reanalysis across kingdoms. Applied to NASA OSDR, it integrates the available
 animal spaceflight and radiation miRNA datasets into a cross-study, layer-aware meta-analysis
-and recovers precursor-level miRNA signal from existing plant RNA-seq, while documenting that
-dedicated plant spaceflight small RNA-seq is still absent. With its code, a reusable synthetic
+and recovers confirmed precursor-level (pri-miRNA) signal across four Flight-vs-Ground
+*Arabidopsis* RNA-seq studies (including reproducible downregulation of `ath-MIR163` across
+`OSD-120`, `OSD-437`, and `OSD-218`), while documenting that dedicated plant spaceflight small
+RNA-seq is still absent. With its code, a reusable synthetic
 benchmark and deposited reference data openly available, the framework is reproducible on
-animal spaceflight data today and positioned to process plant spaceflight small RNA-seq as soon
-as it is generated.
+animal spaceflight data and plant pri-miRNA spaceflight audits today, and positioned to process
+dedicated plant spaceflight small RNA-seq as soon as it is generated.
 
 ---
 
