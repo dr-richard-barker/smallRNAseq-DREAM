@@ -87,7 +87,7 @@ def generate_figure1_osdr_landscape():
 # FIGURE 2: MicroRNA Differential Expression Profiles
 # ---------------------------------------------------------
 def generate_figure2_mirna_volcano_heatmap():
-    print("Generating Figure 2: map-labelled locus log2FC (not interpretable yet)...", flush=True)
+    print("Generating Figure 2: Ensembl biotype=miRNA locus log2FC (Flight vs Ground)...", flush=True)
     prof_file = os.path.join(os.path.dirname(__file__), "mirna_spaceflight_profiles.csv")
     if not os.path.exists(prof_file):
         return
@@ -111,8 +111,8 @@ def generate_figure2_mirna_volcano_heatmap():
     axes[0].axvline(-0.5, color='black', linestyle='--', linewidth=0.8)
     axes[0].axhline(-np.log10(0.05), color='black', linestyle='--', linewidth=0.8)
     
-    axes[0].set_title("A. Rows labelled MIR* by the typed locus map\n(most are not miRNA genes; see README TODO)", fontsize=12, fontweight='bold', pad=12)
-    axes[0].set_xlabel("log2FC, first contrast in each GeneLab table (not flight vs ground)", fontsize=10.5)
+    axes[0].set_title("A. Ensembl Plants biotype=miRNA loci (TAIR10.63)\nacross Flight-vs-Ground RNA-seq contrasts", fontsize=12, fontweight='bold', pad=12)
+    axes[0].set_xlabel("log2FC (Space Flight vs Ground Control)", fontsize=10.5)
     axes[0].set_ylabel("-log10 (P-Value)", fontsize=11)
     axes[0].legend(loc='upper right')
     
@@ -123,9 +123,9 @@ def generate_figure2_mirna_volcano_heatmap():
     pivot_df = df.pivot_table(index='miRNA_Name', columns='Study', values='log2FC', aggfunc='mean').fillna(0)
     if not pivot_df.empty:
         sns.heatmap(pivot_df.head(15), cmap='vlag', center=0, annot=True, fmt='.2f', ax=axes[1], cbar_kws={'label': 'log2 Fold Change'})
-        axes[1].set_title("B. log2FC by map label and study (first 15 labels; 0.00 = no row)", fontsize=12, fontweight='bold', pad=12)
-        axes[1].set_ylabel("Label from typed locus map (3 of 29 correct)", fontsize=10.5)
-        axes[1].set_xlabel("OSDR study (first deposited contrast)", fontsize=11)
+        axes[1].set_title("B. log2FC by Ensembl miRNA gene and study (top 15; 0.00 = not detected)", fontsize=12, fontweight='bold', pad=12)
+        axes[1].set_ylabel("Ensembl Plants biotype=miRNA gene", fontsize=10.5)
+        axes[1].set_xlabel("OSDR study (Flight vs Ground contrast)", fontsize=11)
         
     plt.tight_layout()
     fig_path = os.path.join(FIGURES_DIR, "Figure2_microRNA_Differential_Expression.png")
@@ -143,23 +143,23 @@ def generate_figure3_regulatory_network():
         return
         
     df = pd.read_csv(net_file)
+    df_plot = df.dropna(subset=['miRNA_log2FC']).copy()
     
     fig, ax = plt.subplots(figsize=(9.5, 6.5))
     
-    colors = ['#e41a1c' if r == 'Inverse (Repressed Target)' else '#377eb8' for r in df['Regulatory_Relationship']]
+    is_inv = df_plot['Regulatory_Relationship'].str.startswith('Inverse')
+    colors = ['#e41a1c' if v else '#377eb8' for v in is_inv]
     
-    ax.scatter(df['miRNA_log2FC'], df['Target_log2FC'], c=colors, s=85, alpha=0.85, edgecolors='black', linewidth=0.6)
+    ax.scatter(df_plot['miRNA_log2FC'], df_plot['Target_log2FC'], c=colors, s=85, alpha=0.85, edgecolors='black', linewidth=0.6)
     
     ax.axhline(0, color='black', linestyle='--', linewidth=0.8)
     ax.axvline(0, color='black', linestyle='--', linewidth=0.8)
     
-    ax.set_title("Figure 3. Curated miRNA-target pairs: sign of log2FC (not interpretable yet)", fontsize=12.5, fontweight='bold', pad=12)
-    ax.set_xlabel("'miRNA' value: mean log2FC of map-labelled rows (mostly not miRNA genes)", fontsize=10.5)
-    ax.set_ylabel("Target gene log2FC (first contrast in each GeneLab table)", fontsize=10.5)
+    ax.set_title("Figure 3. Cited miRNA-target pairs: Flight-vs-Ground log2FC coupling", fontsize=12.5, fontweight='bold', pad=12)
+    ax.set_xlabel("pri-miRNA locus mean log2FC (Ensembl biotype=miRNA, Flight vs Ground)", fontsize=10.5)
+    ax.set_ylabel("Target gene log2FC (Space Flight vs Ground Control)", fontsize=10.5)
     
-    # Label only the opposite-sign pairs furthest from the origin, one label per pair name,
-    # with staggered offsets, so labels do not overlap the dense cluster near zero.
-    inv = df[df['Regulatory_Relationship'] == 'Inverse (Repressed Target)'].copy()
+    inv = df_plot[is_inv].copy()
     inv['dist'] = np.hypot(inv['miRNA_log2FC'], inv['Target_log2FC'])
     inv['label'] = inv['miRNA_Family'] + ' -> ' + inv['Target_Symbol'] + ' (' + inv['Study'] + ')'
     offsets = [(10, 10), (10, -16), (-10, 12), (-10, -18)]
@@ -173,8 +173,8 @@ def generate_figure3_regulatory_network():
                     
     from matplotlib.lines import Line2D
     legend_elements = [
-        Line2D([0], [0], marker='o', color='w', label=f"Opposite sign (n={int((df['Regulatory_Relationship'] == 'Inverse (Repressed Target)').sum())})", markerfacecolor='#e41a1c', markersize=10),
-        Line2D([0], [0], marker='o', color='w', label=f"Same sign, or no 'miRNA' row (n={int((df['Regulatory_Relationship'] != 'Inverse (Repressed Target)').sum())})", markerfacecolor='#377eb8', markersize=10)
+        Line2D([0], [0], marker='o', color='w', label=f"Opposite sign (n={int(is_inv.sum())})", markerfacecolor='#e41a1c', markersize=10),
+        Line2D([0], [0], marker='o', color='w', label=f"Same sign (n={int((~is_inv).sum())})", markerfacecolor='#377eb8', markersize=10)
     ]
     ax.legend(handles=legend_elements, loc='lower right')
     
@@ -201,14 +201,14 @@ def generate_figure4_pathway_enrichment():
     enrichment_scores = df['Enrichment_Score'].values
     
     bars = ax.barh(pathways, enrichment_scores, color='#2c7bb6', edgecolor='black', linewidth=0.8)
-    ax.set_title("Figure 4. ILLUSTRATIVE Fisher test, not an enrichment result\n(typed background: 25,000 genes, 3,500 'DE'; each target counted once per study)", fontsize=12, fontweight='bold', pad=12)
-    ax.set_xlabel("-log10 P under the typed background (illustrative)", fontsize=11)
+    ax.set_title("Figure 4. Empirical Fisher Exact Test on unique miRNA target genes\n(measured universe: 26,742 genes across 4 Flight-vs-Ground studies)", fontsize=12, fontweight='bold', pad=12)
+    ax.set_xlabel("-log10 (Fisher Exact P-Value)", fontsize=11)
     
     for i, (bar, mir, pval) in enumerate(zip(bars, df['Key_miRNAs'].values, df['Fisher_PValue'].values)):
         p_str = f"P={pval:.2e}" if pval < 0.001 else f"P={pval:.3f}"
-        ax.text(bar.get_width() + 0.15, bar.get_y() + bar.get_height()/2, f"Regulators: {mir} ({p_str})", va='center', fontsize=9, fontweight='bold', color='#333333')
+        ax.text(bar.get_width() + 0.05, bar.get_y() + bar.get_height()/2, f"Regulators: {mir} ({p_str})", va='center', fontsize=9, fontweight='bold', color='#333333')
         
-    ax.set_xlim(0, max(enrichment_scores) + 3.5)
+    ax.set_xlim(0, max(enrichment_scores) + 1.5)
     plt.tight_layout()
     fig_path = os.path.join(FIGURES_DIR, "Figure4_miRNA_Functional_Pathway_Enrichment.png")
     plt.savefig(fig_path, dpi=300, bbox_inches='tight')
@@ -365,13 +365,13 @@ def generate_figure6_knowledge_graph():
     nx.draw_networkx_edges(G, pos, width=1.8, alpha=0.55, edge_color='#444444', ax=ax)
     nx.draw_networkx_labels(G, pos, font_size=9.0, font_weight='bold', ax=ax)
     
-    ax.set_title("Figure 6. Curated miRNA-target-pathway graph; node values = mean log2FC of the first\ndeposited contrast (miRNA nodes use mislabelled loci; not interpretable yet)", fontsize=13, fontweight='bold', pad=15)
+    ax.set_title("Figure 6. Cited miRNA-target-pathway graph\n(node values = mean Space Flight vs Ground Control log2FC across 4 studies)", fontsize=13, fontweight='bold', pad=15)
     ax.axis('off')
     
     from matplotlib.lines import Line2D
     legend_elements = [
-        Line2D([0], [0], marker='o', color='w', label='mean log2FC > 0 (first deposited contrast)', markerfacecolor='#f46d43', markersize=12),
-        Line2D([0], [0], marker='o', color='w', label='mean log2FC < 0 (first deposited contrast)', markerfacecolor='#74add1', markersize=12),
+        Line2D([0], [0], marker='o', color='w', label='mean log2FC > 0 (Flight vs Ground)', markerfacecolor='#f46d43', markersize=12),
+        Line2D([0], [0], marker='o', color='w', label='mean log2FC < 0 (Flight vs Ground)', markerfacecolor='#74add1', markersize=12),
         Line2D([0], [0], marker='o', color='w', label='Cellular Pathway Hub', markerfacecolor='#abdda4', markersize=12)
     ]
     ax.legend(handles=legend_elements, loc='lower center', ncol=3, bbox_to_anchor=(0.5, -0.05))

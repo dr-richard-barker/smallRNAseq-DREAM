@@ -1,123 +1,197 @@
-Study,Assay,Gene_ID,miRNA_Name,log2FC,PValue,Significant,Direction
-OSD-437,RNA-seq (polyA),AT1G30580,MIR395b,-0.400420993228888,0.0160230260220154,False,Downregulated
-OSD-437,RNA-seq (polyA),AT1G53160,MIR156b,-1.94320731493181,0.0004234451805235,True,Downregulated
-OSD-437,RNA-seq (polyA),AT1G62670,MIR160a,-0.159329416723607,0.519004513785158,False,Downregulated
-OSD-437,RNA-seq (polyA),AT1G75710,MIR171b,-0.0849546671326283,0.684345350101737,False,Downregulated
-OSD-437,RNA-seq (polyA),AT2G24950,MIR156c,0.0,1.0,False,Downregulated
-OSD-437,RNA-seq (polyA),AT2G28610,MIR168a,0.196287933932293,0.781963444978268,False,Upregulated
-OSD-437,RNA-seq (polyA),AT2G38400,MIR398a,0.0053809359672025,0.988669615207359,False,Upregulated
-OSD-437,RNA-seq (polyA),AT2G47540,MIR165a,-2.29084539927743,0.172731583013125,False,Downregulated
-OSD-437,RNA-seq (polyA),AT3G11440,MIR172c,0.951698948176327,0.0009413650019852,True,Upregulated
-OSD-437,RNA-seq (polyA),AT3G61710,MIR166b,-0.312674377781489,0.0984647635451375,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G02195,MIR162a,-0.492825548471993,0.414148880390114,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G04270,MIR172e,-0.363073953557154,0.222594147593476,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G07745,MIR164b,-1.0412361267435,0.585510101344414,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G10940,MIR156d,0.183904699080897,0.22007212126545,False,Upregulated
-OSD-437,RNA-seq (polyA),AT5G10950,MIR156e,-0.0122058736037443,0.954711899444447,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G10960,MIR156f,-0.27149195504214,0.0601573614827783,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G60860,MIR172b,-0.388223693662534,0.0912798246472607,False,Downregulated
-OSD-437,RNA-seq (polyA),AT5G64380,MIR163,-0.345119614492653,0.365730962944713,False,Downregulated
-OSD-120,Bulk RNA-seq,AT1G11735,MIR171c,-0.551218269923121,0.92255725820612,False,Downregulated
-OSD-120,Bulk RNA-seq,AT1G30580,MIR395b,-0.0706979557039609,0.77610652205997,False,Downregulated
-OSD-120,Bulk RNA-seq,AT1G62670,MIR160a,0.930463655296104,0.0958183954191472,False,Upregulated
-OSD-120,Bulk RNA-seq,AT1G73687,MIR159b,1.13181682098111,0.547639399009333,False,Upregulated
-OSD-120,Bulk RNA-seq,AT1G75710,MIR171b,0.537257719126432,0.0766873019564737,False,Upregulated
-OSD-120,Bulk RNA-seq,AT2G38400,MIR398a,-0.844733837749767,0.124224931068521,False,Downregulated
-OSD-120,Bulk RNA-seq,AT2G39175,MIR172a,1.89624313847265,0.183777636558884,False,Upregulated
-OSD-120,Bulk RNA-seq,AT2G46685,MIR166a,0.245520490845819,0.900557809480372,False,Upregulated
-OSD-120,Bulk RNA-seq,AT2G47540,MIR165a,-3.94977735119846,0.0124310521047115,True,Downregulated
-OSD-120,Bulk RNA-seq,AT3G04765,MIR167b,0.224726055345152,0.882021150125567,False,Upregulated
-OSD-120,Bulk RNA-seq,AT3G11440,MIR172c,0.142752942168286,0.707611992366953,False,Upregulated
-OSD-120,Bulk RNA-seq,AT3G13405,MIR164a,-0.298422422548205,0.724558729794265,False,Downregulated
-OSD-120,Bulk RNA-seq,AT3G22886,MIR167c,0.4178718317139,0.891033723706319,False,Upregulated
-OSD-120,Bulk RNA-seq,AT3G26815,MIR171a,1.39252607733012,0.847891995053376,False,Upregulated
-OSD-120,Bulk RNA-seq,AT3G61710,MIR166b,0.296863641641772,0.329049164915373,False,Upregulated
-OSD-120,Bulk RNA-seq,AT5G02195,MIR162a,0.930117788888838,0.0736864098611259,False,Upregulated
-OSD-120,Bulk RNA-seq,AT5G04270,MIR172e,-0.171074777126768,0.534726875084379,False,Downregulated
-OSD-120,Bulk RNA-seq,AT5G07725,MIR393a,0.368327103705292,0.753758317100407,False,Upregulated
-OSD-120,Bulk RNA-seq,AT5G07745,MIR164b,-2.50287038278547,0.330704156547198,False,Downregulated
-OSD-120,Bulk RNA-seq,AT5G10940,MIR156d,0.0011145088623666,0.997020503965509,False,Upregulated
-OSD-120,Bulk RNA-seq,AT5G10950,MIR156e,-0.394295092909524,0.0461229459119345,False,Downregulated
-OSD-120,Bulk RNA-seq,AT5G10960,MIR156f,-0.55309741789596,0.0155259220866638,True,Downregulated
-OSD-120,Bulk RNA-seq,AT5G14545,MIR398b,0.403159156492681,0.815559935379634,False,Upregulated
-OSD-120,Bulk RNA-seq,AT5G14565,MIR398c,0.385372791867346,0.907417887901967,False,Upregulated
-OSD-120,Bulk RNA-seq,AT5G60860,MIR172b,-0.0572332677551564,0.888837904120093,False,Downregulated
-OSD-120,Bulk RNA-seq,AT5G64380,MIR163,-0.709819263838708,0.245321252799622,False,Downregulated
-OSD-218,Bulk RNA-seq,AT1G30580,MIR395b,-0.127468037469994,0.239840464672026,False,Downregulated
-OSD-218,Bulk RNA-seq,AT1G53160,MIR156b,3.48051951851644,0.0201243635840552,True,Upregulated
-OSD-218,Bulk RNA-seq,AT1G62670,MIR160a,-0.0379151308760902,0.910317984589095,False,Downregulated
-OSD-218,Bulk RNA-seq,AT1G73687,MIR159b,-0.96317160748758,0.375474097202686,False,Downregulated
-OSD-218,Bulk RNA-seq,AT1G75710,MIR171b,0.171495954615807,0.523544141037392,False,Upregulated
-OSD-218,Bulk RNA-seq,AT2G38400,MIR398a,-0.370353971700759,0.0625070343343678,False,Downregulated
-OSD-218,Bulk RNA-seq,AT2G39175,MIR172a,-0.317473606648463,0.905983194313176,False,Downregulated
-OSD-218,Bulk RNA-seq,AT2G46685,MIR166a,-0.0673059500124619,0.96991209726087,False,Downregulated
-OSD-218,Bulk RNA-seq,AT2G47540,MIR165a,0.0626459639216831,0.676614494691446,False,Upregulated
-OSD-218,Bulk RNA-seq,AT3G11440,MIR172c,-0.0158884461471629,0.966606816827335,False,Downregulated
-OSD-218,Bulk RNA-seq,AT3G13405,MIR164a,-0.59506890544427,0.588642858146896,False,Downregulated
-OSD-218,Bulk RNA-seq,AT3G22886,MIR167c,-1.90786375054245,0.493279087697133,False,Downregulated
-OSD-218,Bulk RNA-seq,AT3G26815,MIR171a,0.524367442177922,0.833014186335912,False,Upregulated
-OSD-218,Bulk RNA-seq,AT3G61710,MIR166b,0.235280150725862,0.331265347626223,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G02195,MIR162a,0.0603121851439769,0.904106702886079,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G04270,MIR172e,-0.353433367729819,0.0671298178482366,False,Downregulated
-OSD-218,Bulk RNA-seq,AT5G07725,MIR393a,0.417554193685191,0.802270729391498,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G07745,MIR164b,-3.23056271176167,0.0664245607320715,False,Downregulated
-OSD-218,Bulk RNA-seq,AT5G10940,MIR156d,0.0597077916196206,0.812786700830642,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G10950,MIR156e,0.233782573930806,0.155797271746122,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G10960,MIR156f,0.229002103166234,0.0325416217558658,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G14545,MIR398b,-1.02221124694221,0.45741464209158,False,Downregulated
-OSD-218,Bulk RNA-seq,AT5G14565,MIR398c,0.207867111854425,0.918703482258289,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G60860,MIR172b,0.12550703145914,0.577738744685567,False,Upregulated
-OSD-218,Bulk RNA-seq,AT5G64380,MIR163,-1.02733230467095,0.0800306268486441,False,Downregulated
-OSD-217,Bulk RNA-seq,AT1G30580,MIR395b,0.235284891467514,0.0022752042844905,False,Upregulated
-OSD-217,Bulk RNA-seq,AT1G53160,MIR156b,-5.16525660663962,1.7243358059784e-11,True,Downregulated
-OSD-217,Bulk RNA-seq,AT1G62670,MIR160a,0.0330909059403405,0.826183311140823,False,Upregulated
-OSD-217,Bulk RNA-seq,AT1G75710,MIR171b,-0.164736355035908,0.316401922256538,False,Downregulated
-OSD-217,Bulk RNA-seq,AT2G28610,MIR168a,-4.32891620922989,0.0024177595565893,True,Downregulated
-OSD-217,Bulk RNA-seq,AT2G38400,MIR398a,0.549188841610478,0.0387489716127889,True,Upregulated
-OSD-217,Bulk RNA-seq,AT2G47540,MIR165a,7.77684631167518,7.999511661900981e-20,True,Upregulated
-OSD-217,Bulk RNA-seq,AT3G11440,MIR172c,0.0618699949984196,0.7203022569652,False,Upregulated
-OSD-217,Bulk RNA-seq,AT3G61710,MIR166b,-0.11021496041317,0.290241022885564,False,Downregulated
-OSD-217,Bulk RNA-seq,AT5G02195,MIR162a,-4.38537555848537,0.0543906021760701,False,Downregulated
-OSD-217,Bulk RNA-seq,AT5G04270,MIR172e,-0.187036063804346,0.128240914821649,False,Downregulated
-OSD-217,Bulk RNA-seq,AT5G10940,MIR156d,-0.0162924756551956,0.865008523481249,False,Downregulated
-OSD-217,Bulk RNA-seq,AT5G10950,MIR156e,-0.207212826842471,0.0771153952623149,False,Downregulated
-OSD-217,Bulk RNA-seq,AT5G10960,MIR156f,0.291419094655143,0.0011555232242525,False,Upregulated
-OSD-217,Bulk RNA-seq,AT5G60860,MIR172b,-0.948037046385335,0.0004372385666639,True,Downregulated
-OSD-217,Bulk RNA-seq,AT5G64380,MIR163,-3.2996077534049,1.17018190992045e-58,True,Downregulated
-OSD-565,Bulk RNA-seq,AT1G30580,MIR395b,-0.0468298768974816,2.12529291750833e-34,False,Downregulated
-OSD-565,Bulk RNA-seq,AT1G53160,MIR156b,-0.310037387170973,2.35779726944186e-24,False,Downregulated
-OSD-565,Bulk RNA-seq,AT1G62670,MIR160a,0.669248729237877,0.0469497767474628,True,Upregulated
-OSD-565,Bulk RNA-seq,AT1G75710,MIR171b,-0.202130692494078,0.0575670976902275,False,Downregulated
-OSD-565,Bulk RNA-seq,AT2G28610,MIR168a,-0.690940968982691,0.834282942161976,False,Downregulated
-OSD-565,Bulk RNA-seq,AT2G38400,MIR398a,-0.0312668449848702,0.0029042359113952,False,Downregulated
-OSD-565,Bulk RNA-seq,AT2G46685,MIR166a,0.0,1.0,False,Downregulated
-OSD-565,Bulk RNA-seq,AT2G47540,MIR165a,6.42476600099008,4.88207289939649e-26,True,Upregulated
-OSD-565,Bulk RNA-seq,AT3G11440,MIR172c,0.22284585739682,0.0191165588830284,False,Upregulated
-OSD-565,Bulk RNA-seq,AT3G13405,MIR164a,2.68389873823776,0.985612900376646,False,Upregulated
-OSD-565,Bulk RNA-seq,AT3G26815,MIR171a,0.37834617424793,1.0,False,Upregulated
-OSD-565,Bulk RNA-seq,AT3G61710,MIR166b,0.210177844844515,0.033376102594054,False,Upregulated
-OSD-565,Bulk RNA-seq,AT5G02195,MIR162a,-3.48261082121715,0.261901802356637,False,Downregulated
-OSD-565,Bulk RNA-seq,AT5G04270,MIR172e,0.496743057462262,0.101140594220376,False,Upregulated
-OSD-565,Bulk RNA-seq,AT5G07725,MIR393a,-0.720513027742457,0.872718701033726,False,Downregulated
-OSD-565,Bulk RNA-seq,AT5G07745,MIR164b,1.49054195534694,0.0006243345873167,True,Upregulated
-OSD-565,Bulk RNA-seq,AT5G10940,MIR156d,0.0464577211385821,0.0710485265071866,False,Upregulated
-OSD-565,Bulk RNA-seq,AT5G10950,MIR156e,-0.209247601813979,0.227413511355082,False,Downregulated
-OSD-565,Bulk RNA-seq,AT5G10960,MIR156f,-0.127560829709785,1.51343077232997e-06,False,Downregulated
-OSD-565,Bulk RNA-seq,AT5G60860,MIR172b,-0.180817935328411,4.4959701578807e-09,False,Downregulated
-OSD-565,Bulk RNA-seq,AT5G64380,MIR163,-0.378876550407086,4.32847149909392e-186,False,Downregulated
-OSD-782,Bulk RNA-seq,AT1G30580,MIR395b,0.149577954215249,0.0038636556861322,False,Upregulated
-OSD-782,Bulk RNA-seq,AT1G53160,MIR156b,1.10476678719713,4.25610247517113e-07,True,Upregulated
-OSD-782,Bulk RNA-seq,AT1G62670,MIR160a,-0.0449853995497366,0.782423336785035,False,Downregulated
-OSD-782,Bulk RNA-seq,AT1G75710,MIR171b,-0.525781492878756,5.91438084929646e-06,True,Downregulated
-OSD-782,Bulk RNA-seq,AT2G28610,MIR168a,0.0947819429304024,0.917018619507023,False,Upregulated
-OSD-782,Bulk RNA-seq,AT2G38400,MIR398a,-0.102614356277703,0.743463447940346,False,Downregulated
-OSD-782,Bulk RNA-seq,AT3G11440,MIR172c,0.400570864493061,0.0122175810323357,False,Upregulated
-OSD-782,Bulk RNA-seq,AT3G26815,MIR171a,0.739131150087243,0.806845423923359,False,Upregulated
-OSD-782,Bulk RNA-seq,AT3G61710,MIR166b,0.228447431354833,0.0001152351843122,False,Upregulated
-OSD-782,Bulk RNA-seq,AT5G02195,MIR162a,0.0375128642442077,0.961630732048793,False,Upregulated
-OSD-782,Bulk RNA-seq,AT5G04270,MIR172e,0.62420753740238,3.98379745612763e-06,True,Upregulated
-OSD-782,Bulk RNA-seq,AT5G10940,MIR156d,-0.209670540220156,0.0009294821517844,False,Downregulated
-OSD-782,Bulk RNA-seq,AT5G10950,MIR156e,-0.337843884675234,1.18794991531993e-06,False,Downregulated
-OSD-782,Bulk RNA-seq,AT5G10960,MIR156f,-0.205389329589569,0.0004018680382044,False,Downregulated
-OSD-782,Bulk RNA-seq,AT5G60860,MIR172b,1.18034526552302,9.565062777972021e-25,True,Upregulated
-OSD-782,Bulk RNA-seq,AT5G64380,MIR163,0.045959930349193,0.659205680496215,False,Upregulated
+Study,Assay,Contrast,Gene_ID,miRNA_Name,log2FC,PValue,AdjPValue,Significant,Direction
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT1G09687,ath-MIR4228,-0.645405486499737,0.781148051205777,1.0,False,Downregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT1G31173,ath-MIR167d,0.821739848497267,0.302477934732939,0.549152200950372,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT1G66725,ath-MIR163,-1.61253317868549,0.0148412871781404,0.0784880883023308,True,Downregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT2G03855,ath-MIR5642b,-1.41903262419137,0.536240110188865,1.0,False,Downregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT3G06345,ath-MIR5642a,-0.381189452354059,0.5679112189494,0.771486124190505,False,Downregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT3G23326,ath-MIR853,1.98530872686132,0.442717993000731,1.0,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT4G04125,ath-MIR2936,-2.62450284115595,0.000776502281887,0.0087968076841007,True,Downregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT4G04835,ath-MIR841b,1.53019663110791,0.678593117287887,1.0,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT4G13493,ath-MIR850,0.709897726917187,0.786818789506705,1.0,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT4G13494,ath-MIR863,0.960627826883202,0.484041345672948,1.0,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT4G24415,ath-MIR824,0.804855061096853,0.255491261528747,0.499612855571497,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT5G03475,ath-MIR3434,-0.904599659652057,0.676915270323157,1.0,False,Downregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT5G03552,ath-MIR822,1.93814413658716,0.10798746337392,0.298930335526653,False,Upregulated
+OSD-437,RNA-seq (polyA),(6 day & uG & Space Flight)v(6 day & 1G on Earth & Ground Control),AT5G08210,ath-MIR834,-0.617608840653959,0.327624861447078,0.574554355575968,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G01046,ath-MIR838,0.0683049010993036,0.985277101702981,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G01183,ath-MIR165a,-0.256094176064451,0.920146654041971,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G04027,ath-MIR2112,-3.07636933915869,0.669010740025817,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G04393,ath-MIR5640,0.0949482411025033,0.989567092636642,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G04423,ath-MIR5656,-2.2126428338066,0.714859823767341,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G06597,ath-MIR5654,-1.00617498214098,0.826796421347995,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G09473,ath-MIR415,-1.49317458394944,0.222588389046696,0.664132023323663,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G09687,ath-MIR4228,-0.266709626804929,0.69691527882812,0.931220481087099,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G11735,ath-MIR171b,2.00778891979197,0.719487921784377,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G12294,ath-MIR472,-1.89616890193487,0.497089646965717,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G14071,ath-MIR830,0.714738115154789,0.626322267536597,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G18075,ath-MIR159b,-0.195280392181603,0.744894916997118,0.944209478034576,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G18879,ath-MIR837,-0.301184725198772,0.844824669169946,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G20375,ath-MIR394a,0.970400540690923,0.893685961589789,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G31173,ath-MIR167d,0.0,1.0,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G32713,ath-MIR829,-2.71801745941009,0.153280848574943,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G32992,ath-MIR856,-0.629775042973549,0.92955838230976,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G48267,ath-MIR161,1.91836337975918,0.04276470382519,1.0,True,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G61224,ath-MIR842,0.429293184513487,0.902468904941414,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G61226,ath-MIR846,-0.732720606882363,0.818700692227394,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G62035,ath-MIR171c,-0.20573307557629,0.924041536449831,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G66725,ath-MIR163,-5.66838636888681,0.0001987740869062,0.0261283332078298,True,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G66783,ath-MIR157a,1.08434395989839,0.779757420071418,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G67195,ath-MIR414,-4.3461881052132,0.0356830218077455,1.0,True,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G67481,ath-MIR839,-0.879990640939834,0.746122015080192,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G71002,ath-MIR858a,-0.309303801914834,0.965788208004141,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G73687,ath-MIR159a,-0.778206629918428,0.706177951538828,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G76062,ath-MIR835,-0.670556210073761,0.887609459099501,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G77235,ath-MIR402,-0.38488310271756,0.757622253997387,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G78206,ath-MIR775,-2.3731993208781,0.0499588502905013,1.0,True,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT1G78478,ath-MIR833a,-0.337591188885493,0.789698572534368,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G02741,ath-MIR840,0.285627080631779,0.870716827795417,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G03855,ath-MIR5642b,0.978828443289252,0.804693947779893,0.961473189584694,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G08035,ath-MIR5019,0.994745036984646,0.840684062983553,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G08235,ath-MIR5021,0.850437286431383,0.823408881527982,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G08275,ath-MIR5637,1.04767264391772,0.679965338757779,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G10606,ath-MIR396a,-1.2383711832209,0.804185468707606,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G22496,ath-MIR779,-3.58414697238542,0.0261772970423533,1.0,True,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G23347,ath-MIR844,0.127366286649559,0.922178182435268,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G39175,ath-MIR160a,-0.0266344832339838,0.986482321108358,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G46685,ath-MIR166a,-0.917117324494568,0.656619303481512,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G47015,ath-MIR408,0.272575152294731,0.754736261872679,0.94784301293729,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT2G47275,ath-MIR403,-1.67438331876507,0.11287312462783,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G03625,ath-MIR3440b,-1.00884153249,0.539802142786756,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G04765,ath-MIR167c,-1.50290256363535,0.381096470431398,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G06345,ath-MIR5642a,-0.93826055433491,0.0917126313314943,0.472311754789358,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G06595,ath-MIR5638a,1.80758480358441,0.794558540596534,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G07515,ath-MIR5651,0.715843051247245,0.673411907381956,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G09515,ath-MIR1888b,2.40239282983711,0.558058204316397,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G09615,ath-MIR8182,-1.04853555374619,0.46803433531932,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G10745,ath-MIR158a,-0.421077517984259,0.731669739038955,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G11435,ath-MIR172c,0.987591530839249,0.838742353838819,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G13405,ath-MIR169a,-1.53090865550804,0.0971165718739077,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G13724,ath-MIR823,0.0,1.0,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G22886,ath-MIR167a,1.4014276527257,0.634008852857406,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G23326,ath-MIR853,-2.32701852759765,0.747069365426047,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G26812,ath-MIR169i,-3.09875829726495,0.666700789711794,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G26813,ath-MIR169j,1.0078460724899,0.854159163558675,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G26815,ath-MIR169k,3.19960530266164,0.656547180758175,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G26816,ath-MIR169l,2.089670799575,0.771590920850833,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G26818,ath-MIR169m,1.76134985871507,0.623510804263776,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G26819,ath-MIR169n,1.58915773107372,0.699558749197657,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G59884,ath-MIR827,1.01807031262549,0.88849674271835,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT3G61897,ath-MIR166b,-0.440911493400498,0.495930419344465,0.85303935760882,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G03445,ath-MIR447a,-1.15042799450443,0.508222079670042,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G04835,ath-MIR841b,2.8125762106313,0.479519452207285,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G06260,ath-MIR4221,0.853137485976469,0.805626464177766,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G07100,ath-MIR5017,0.295009866506869,0.887736120524068,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G09925,ath-MIR5658,0.0487075949977163,0.972697001988768,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G13494,ath-MIR863,-2.03563080016794,0.778183167836095,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G13554,ath-MIR857,2.75300450087711,0.190428666819427,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G13555,ath-MIR397b,-2.36821185673079,0.157625930243625,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G17788,ath-MIR160b,0.0266985726248827,0.982276061721526,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G19395,ath-MIR168a,1.66794424574791,0.253243533627074,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G24415,ath-MIR824,0.163466470427547,0.873065782655397,0.979439229925781,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G27765,ath-MIR828,2.51119612389236,0.521381503680623,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G30972,ath-MIR156b,-2.07075488401696,0.619196260278891,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G31877,ath-MIR156c,1.9980566276045,0.759623959748444,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT4G32445,ath-MIR419,0.391443116905911,0.95657843298968,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G01747,ath-MIR164b,1.81802305826597,0.68509044272771,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G03265,ath-MIR5631,0.700818757559687,0.572930517447031,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G03475,ath-MIR3434,0.994111067276984,0.666525793181901,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G03552,ath-MIR822,0.774578296874632,0.043580794338826,0.344992978625788,True,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G04145,ath-MIR5641,-3.27572433787837,0.648723681118096,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G04415,ath-MIR5657,-2.16954112685956,0.0608986283361034,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G07055,ath-MIR5665,2.73852415949759,0.70148330857647,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G07875,ath-MIR4245,-0.286298739345669,0.852752277267854,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G07965,ath-MIR8181,0.0,1.0,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G08185,ath-MIR162a,0.0174780919800297,0.982409700535944,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G08210,ath-MIR834,-0.664707262378698,0.660174670269816,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G11977,ath-MIR156e,-2.64899191813725,0.713247053857946,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G14545,ath-MIR398b,0.408285641767815,0.807654845278351,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G14565,ath-MIR398c,-2.09615318251958,0.53548054198995,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G24825,ath-MIR169b,2.06797588797466,0.628861979990666,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G26038,ath-MIR860,-0.298664681100425,0.661125629651269,0.916794231304077,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G39635,ath-MIR169c,-4.3557499632837,0.108621366048554,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G41663,ath-MIR319b,0.107046892743048,0.910458582303316,0.984551442637922,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G41905,ath-MIR166e,-0.201235474346938,0.888240015159488,1.0,False,Downregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G46845,ath-MIR160c,0.811940238205051,0.800254171817516,1.0,False,Upregulated
+OSD-120,RNA-seq (ribo-depletion),(Col-0 & Space Flight & Light Treatment)v(Col-0 & Ground Control & Light Treatment),AT5G58465,ath-MIR390b,0.0171677628148252,0.998113468753635,1.0,False,Upregulated
+OSD-217,RNA-seq (cDNA),(leaf & Space Flight)v(leaf & Ground Control),AT1G08287,ath-MIR5647,0.695983470840373,0.840585608522479,0.871874031155155,False,Upregulated
+OSD-217,RNA-seq (cDNA),(leaf & Space Flight)v(leaf & Ground Control),AT1G61226,ath-MIR846,-1.24020225387111,0.61638178346714,0.676332041915785,False,Downregulated
+OSD-217,RNA-seq (cDNA),(leaf & Space Flight)v(leaf & Ground Control),AT1G66725,ath-MIR163,-0.527108610177166,0.56882793964975,0.632757099246611,False,Downregulated
+OSD-217,RNA-seq (cDNA),(leaf & Space Flight)v(leaf & Ground Control),AT3G06345,ath-MIR5642a,1.45974079032564,0.0021495494999041,0.0039421977886499,True,Upregulated
+OSD-217,RNA-seq (cDNA),(leaf & Space Flight)v(leaf & Ground Control),AT5G03552,ath-MIR822,-2.22958962659911,0.0022585890787082,0.0041334928357474,True,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G01183,ath-MIR165a,0.439413848578374,0.885968733878797,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G09213,ath-MIR858b,-0.433677547092868,0.89459202909189,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G09473,ath-MIR415,-1.8153644173164,0.337187672414471,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G09687,ath-MIR4228,0.381643193411424,0.56978212056089,0.782499294226089,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G12294,ath-MIR472,3.38182349686613,0.309889144514711,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G14071,ath-MIR830,0.0,1.0,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G18075,ath-MIR159b,0.0048923251880361,0.993097277879289,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G18879,ath-MIR837,-0.398845922501706,0.84847198065764,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G31173,ath-MIR167d,1.46846168065384,0.188388029465554,0.434894889617528,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G32713,ath-MIR829,0.322260209104406,0.740217915201602,0.884743939232355,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G48267,ath-MIR161,0.810893398639425,0.404361319716723,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G53687,ath-MIR169e,3.30699204045955,0.280592025378786,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G62035,ath-MIR171c,-1.41974947138125,0.619741985817759,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G66725,ath-MIR163,-0.782807982654918,0.0140329625207673,0.0809909847615294,True,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G67195,ath-MIR414,-0.180113617440591,0.713973337463897,0.869855865719711,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G67481,ath-MIR839,-1.25148680866217,0.3587472275352,0.619545954339125,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G73687,ath-MIR159a,-1.3422236454668,0.28180541235282,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G76062,ath-MIR835,-4.37850578113444,0.455631889776734,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G77235,ath-MIR402,-0.154085350570416,0.857826901015005,0.94070133814365,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G78206,ath-MIR775,0.64750556772349,0.215142707176303,0.469003202179928,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT1G78478,ath-MIR833a,0.0075710450516892,0.993104989582996,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G02741,ath-MIR840,-0.119308326792932,0.941895544223782,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G03445,ath-MIR398a,1.65670876036069,0.676297473677844,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G03855,ath-MIR5642b,-0.635178379544877,0.751204783957329,0.891330145433258,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G08275,ath-MIR5637,-0.0345086409995501,0.986051287827721,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G08555,ath-MIR8170,1.037456063547,0.721153490283302,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G10606,ath-MIR396a,-0.282667186324199,0.92972359136264,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G22496,ath-MIR779,-1.71312989888,0.104217187036528,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G23347,ath-MIR844,2.13262232482182,0.539786530817889,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G39175,ath-MIR160a,0.252153011530441,0.925331523347196,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G46685,ath-MIR166a,0.447458063003735,0.792723709622103,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G47015,ath-MIR408,0.565362330465867,0.150437220203321,0.381111530568454,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT2G47275,ath-MIR403,1.0622078884568,0.415907395436331,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G03625,ath-MIR3440b,0.48106105834457,0.902722846307899,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G06345,ath-MIR5642a,-0.142607002060338,0.673584169021776,0.84701240415945,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G09615,ath-MIR8182,0.686454730515457,0.722718162439115,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G10745,ath-MIR158a,0.0297268193256864,0.984162413426501,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G13405,ath-MIR169a,1.2944824205636,0.217125665125215,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G13724,ath-MIR823,-1.11479938291447,0.443401985305566,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G18217,ath-MIR157c,-0.784007424409312,0.734142091832044,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G22886,ath-MIR167a,1.00198286807118,0.720605438383267,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G26813,ath-MIR169j,1.80742414718964,0.172737743397026,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G26815,ath-MIR169k,-0.915051715204494,0.71293030347665,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G59884,ath-MIR827,0.835432205984634,0.703638783274397,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT3G61897,ath-MIR166b,0.532022720104145,0.579000483206103,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G03445,ath-MIR447a,2.47925227782571,0.189864912918383,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G04835,ath-MIR841b,-1.1599781013924,0.843475022729096,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G05105,ath-MIR397a,-0.480200130596706,0.859984634485698,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G07080,ath-MIR8176,-2.29193945949912,0.515317296816926,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G07100,ath-MIR5017,-0.334556789717544,0.899758439519162,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G09925,ath-MIR5658,0.771411815392289,0.675543714288408,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G13494,ath-MIR863,-0.482654943754962,0.903777197346216,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G13554,ath-MIR857,1.0027495101291,0.369355106379121,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G13555,ath-MIR397b,1.7751595891326,0.121397405920417,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G17788,ath-MIR160b,0.93131132517951,0.810453065363437,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G19395,ath-MIR168a,1.19263729178002,0.723352482526934,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G24415,ath-MIR824,-0.812849917342908,0.113936218227774,0.3206090967269,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G27765,ath-MIR828,1.03746063273582,0.706566595445051,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT4G30972,ath-MIR156b,0.0,1.0,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G01747,ath-MIR164b,2.51393782553658,0.205316246894208,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G03265,ath-MIR5631,-1.03146967614076,0.522730024368783,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G03475,ath-MIR3434,-0.139411336804009,0.96095507108859,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G03552,ath-MIR822,0.681226486813483,0.015543548538579,0.0865860249383833,True,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G04145,ath-MIR5641,-1.11131329377831,0.800966105535308,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G04415,ath-MIR5657,0.583838111977315,0.168623892463368,0.408143387016386,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G07875,ath-MIR4245,-1.77245984990122,0.256705314683254,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G08185,ath-MIR162a,0.51419861980255,0.668830820740011,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G08210,ath-MIR834,0.956581336536773,0.633949311470412,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G14545,ath-MIR398b,0.796965314260704,0.562263640730897,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G14565,ath-MIR398c,0.806860501366011,0.681142601914046,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G24825,ath-MIR169b,1.19378676698904,0.580489567908905,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G26038,ath-MIR860,-0.0382770281739353,0.936400167192392,0.975017944621426,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G27807,ath-MIR164c,0.0,1.0,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G39635,ath-MIR169c,1.74338102049575,0.497572674307164,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G39693,ath-MIR869,-0.964741667241304,0.628888877254683,1.0,False,Downregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G41663,ath-MIR319b,2.32323993739874,0.263630337548951,1.0,False,Upregulated
+OSD-218,RNA-seq (polyA),(4 day & Space Flight & Col-0)v(4 day & Ground Control & Col-0),AT5G41905,ath-MIR166e,-1.26166189160804,0.463869645415213,1.0,False,Downregulated
