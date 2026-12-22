@@ -8,6 +8,7 @@
 **A FAIR, cross-species small RNA-seq (miRNA) analysis framework, with an inventory of NASA OSDR plant RNA-seq datasets.**
 
 🌐 **Project site:** https://dr-richard-barker.github.io/smallRNAseq-DREAM/
+🗺️ **Interactive Pipeline MetroMap:** https://dr-richard-barker.github.io/smallRNAseq-DREAM/metromap.html
 
 ---
 
@@ -41,12 +42,19 @@ What the repository contains:
    *Arabidopsis thaliana*, *Brachypodium distachyon*, *Solanum lycopersicum* and *Brassica rapa*.
 2. A scan of GeneLab differential-expression tables for the 325 Ensembl Plants `biotype=miRNA` genes
    using exact Flight-vs-Ground contrasts, written to `mirna_spaceflight_profiles.csv` (196 locus
-   rows across 4 studies; 12 with `|log2FC| ≥ 0.5` and `P ≤ 0.05`).
+   rows across 4 studies; 12 with `|log2FC| ≥ 0.5` and `P ≤ 0.05`, notably `ath-MIR163` (`AT1G66725`)
+   consistently downregulated across `OSD-120`, `OSD-437`, and `OSD-218`, and `ath-MIR822` (`AT5G03552`)
+   altered across `OSD-217`, `OSD-218`, and `OSD-120`).
 3. 24 cited *Arabidopsis* miRNA–target pairs (TarDB & primary literature), joined to the same 4
    Flight-vs-Ground studies (`mirna_mrna_regulatory_network.csv`, 91 study-level rows).
 4. An empirical Fisher exact test per pathway (`target_gene_pathway_enrichment.csv`) comparing unique
-   target genes (`P ≤ 0.05` in ≥1 study) against the measured 26,742-gene universe.
+   target genes (`P ≤ 0.05` in ≥1 study) against the measured 26,742-gene universe (*Auxin Signaling
+   & Root Gravitropism*: 8/8 unique targets significant, Fisher `P = 0.067`).
 5. Seven figures regenerated from those tables. Figures 5 and 7 are schematics.
+6. Draft LaTeX manuscripts in `latex/` compiled for **ASGSR** (*Gravitational and Space Research*,
+   [`latex/asgsr/`](latex/asgsr/)) and ***npj Microgravity*** ([`latex/npj_microgravity/`](latex/npj_microgravity/)),
+   plus an interactive pipeline MetroMap ([`docs/fig_metromap_overview.svg`](docs/fig_metromap_overview.svg),
+   [`docs/metromap_pipeline.json`](docs/metromap_pipeline.json)).
 
 ---
 
@@ -60,6 +68,11 @@ benchmark has not been run yet ([`benchmarking/README.md`](benchmarking/README.m
 ```
 SRA  →  mirnaQC  →  sRNAbench  →  sRNAde  →  mirNOVO
 ```
+
+See [`docs/fig_metromap_overview.svg`](docs/fig_metromap_overview.svg) and the
+[interactive Pipeline MetroMap](https://dr-richard-barker.github.io/smallRNAseq-DREAM/metromap.html)
+for a multi-line overview of all engines and OSDR audit tracks. `pipelines/srnatoolbox/` also
+includes a starter [`Singularity.def`](pipelines/srnatoolbox/Singularity.def).
 
 ### Four Engine Comparison
 
@@ -101,13 +114,13 @@ has no value for that field.
 smallRNAseq-DREAM/
 ├── run_pipeline.py                    # Driver: runs the four stages below in order
 ├── osdr_api_client.py                 # Stage 1: OSDR study inventory + GeneLab table URLs
-├── ncrna_quantifier.py                # Stage 2: scan of DE tables for IDs in the typed MIR map (see Status)
-├── mirna_target_network.py            # Stage 3: curated miRNA-target pairing + illustrative Fisher test
+├── ncrna_quantifier.py                # Stage 2: Ensembl Plants TAIR10.63 biotype=miRNA Flight-vs-Ground scan
+├── mirna_target_network.py            # Stage 3: cited TarDB/literature target pairing + empirical Fisher exact test
 ├── build_dream_manuscript_figures.py  # Stage 4: Figures 1-7
 ├── plant_osdr_inventory.csv / .json   # Stage 1 output
 ├── mirna_spaceflight_profiles.csv     # Stage 2 output
 ├── mirna_mrna_regulatory_network.csv  # Stage 3 output
-├── target_gene_pathway_enrichment.csv # Stage 3 output (illustrative)
+├── target_gene_pathway_enrichment.csv # Stage 3 output (measured 26,742-gene universe)
 ├── figures/                           # Figures 1-7 (Figures 5 and 7 are schematics)
 ├── osdr/                              # OSDR search/download tool + small-RNA survey
 ├── meta-analysis/                     # Cross-study miRNA count-matrix tools + cohort table
@@ -115,9 +128,9 @@ smallRNAseq-DREAM/
 ├── pipelines/                         # Code and notes for each analysis engine
 ├── target_prediction/                 # miRNA target prediction (BLAST) draft
 ├── benchmarking/                      # Synthetic ground-truth accuracy harness (engines not yet run)
-├── docs/                              # Pipeline decision, methods tables, manuscript outline
-├── data/                              # MANIFEST.md only; OSDR downloads land in data/OSD-*/ (gitignored)
-├── tables/                            # 7 CSVs not referenced by any code or doc here (TODO: remove or label)
+├── docs/                              # Pipeline decision, methods tables, manuscript outline, MetroMap SVG/JSON
+├── latex/                             # Draft manuscripts (ASGSR & npj Microgravity styles) + Makefile
+├── data/                              # MANIFEST.md + ensembl_arabidopsis_mirnas.json; OSDR downloads in data/OSD-*/ (gitignored)
 ├── third_party/                       # Notes on third-party tool licences
 ├── requirements.txt / environment.yml
 ├── .zenodo.json / CITATION.cff
